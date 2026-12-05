@@ -302,8 +302,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a2df4d4ea3e956d4ba018c8c2dbdaab9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::LlavesCambiarEscena
-  nombreEscena: 
-  retrasoCarga: 0.3
+  nombreEscena: PruebasMenuVR
+  retrasoCarga: 1
   cartelHover: {fileID: 1439516157}
 --- !u!114 &126844635
 MonoBehaviour:
@@ -685,7 +685,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8332521987539999480, guid: 8da8913f82adf724094b6d0008822f10, type: 3}
       propertyPath: m_Name
-      value: arma (1)
+      value: Spray
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -694,6 +694,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8332521987539999480, guid: 8da8913f82adf724094b6d0008822f10, type: 3}
       insertIndex: -1
       addedObject: {fileID: 174083466}
+    - targetCorrespondingSourceObject: {fileID: 8332521987539999480, guid: 8da8913f82adf724094b6d0008822f10, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 174083473}
   m_SourcePrefab: {fileID: 100100000, guid: 8da8913f82adf724094b6d0008822f10, type: 3}
 --- !u!1 &174083465 stripped
 GameObject:
@@ -715,6 +718,21 @@ MonoBehaviour:
   tipo: 1
   retrasoLanzable: 1.5
   retrasoArma: 3
+--- !u!114 &174083473
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 174083465}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bef5b1fb5d6772540af545d961d3eac9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArmaMoscas
+  controladorMoscas: {fileID: 744977480}
+  moscasEnjambre1: 3
+  moscasEnjambre2: 3
 --- !u!1001 &346027766
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -984,6 +1002,29 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1306516362}
   m_SourcePrefab: {fileID: 100100000, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
+--- !u!1 &744977478 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 461436408775051600, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+  m_PrefabInstance: {fileID: 1437190595}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &744977480
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 744977478}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4e7deda7bd320343bf3b7d2d572754a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ControladorMoscasTutorial
+  enjambre1: {fileID: 1140475742}
+  enjambre2: {fileID: 1548444059}
+  zumbido1: {fileID: 1203195776}
+  zumbido2: {fileID: 1784432371}
+  tiempoReaparicion: 3
+  radioColisionMosca: 0.08
 --- !u!1001 &814610974
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1054,7 +1095,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8332521987539999480, guid: 8da8913f82adf724094b6d0008822f10, type: 3}
       propertyPath: m_Name
-      value: arma (3)
+      value: RaquetaElectrica
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1063,6 +1104,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8332521987539999480, guid: 8da8913f82adf724094b6d0008822f10, type: 3}
       insertIndex: -1
       addedObject: {fileID: 814610976}
+    - targetCorrespondingSourceObject: {fileID: 8332521987539999480, guid: 8da8913f82adf724094b6d0008822f10, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 814610983}
   m_SourcePrefab: {fileID: 100100000, guid: 8da8913f82adf724094b6d0008822f10, type: 3}
 --- !u!1 &814610975 stripped
 GameObject:
@@ -1084,6 +1128,31 @@ MonoBehaviour:
   tipo: 1
   retrasoLanzable: 1.5
   retrasoArma: 3
+--- !u!114 &814610983
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 814610975}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bef5b1fb5d6772540af545d961d3eac9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArmaMoscas
+  controladorMoscas: {fileID: 744977480}
+  moscasEnjambre1: 2
+  moscasEnjambre2: 2
+--- !u!4 &1140475742 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5769847599315437034, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+  m_PrefabInstance: {fileID: 1437190595}
+  m_PrefabAsset: {fileID: 0}
+--- !u!82 &1203195776 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 7525201273713642733, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+  m_PrefabInstance: {fileID: 1437190595}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1306516357 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1767192433, guid: f6336ac4ac8b4d34bc5072418cdc62a0, type: 3}
@@ -1328,6 +1397,118 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!1001 &1437190595
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 62471552149792241, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: count
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 461436408775051600, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_Name
+      value: Moscas(Instrucciones)
+      objectReference: {fileID: 0}
+    - target: {fileID: 752755301273807959, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.081
+      objectReference: {fileID: 0}
+    - target: {fileID: 752755301273807959, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.513
+      objectReference: {fileID: 0}
+    - target: {fileID: 752755301273807959, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 5.299
+      objectReference: {fileID: 0}
+    - target: {fileID: 752755301273807959, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9960566
+      objectReference: {fileID: 0}
+    - target: {fileID: 752755301273807959, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.02247245
+      objectReference: {fileID: 0}
+    - target: {fileID: 752755301273807959, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.060833756
+      objectReference: {fileID: 0}
+    - target: {fileID: 752755301273807959, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.060542602
+      objectReference: {fileID: 0}
+    - target: {fileID: 752755301273807959, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 2.143
+      objectReference: {fileID: 0}
+    - target: {fileID: 752755301273807959, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -7.123
+      objectReference: {fileID: 0}
+    - target: {fileID: 752755301273807959, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -7.09
+      objectReference: {fileID: 0}
+    - target: {fileID: 2639999957435972654, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.32
+      objectReference: {fileID: 0}
+    - target: {fileID: 2639999957435972654, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 2639999957435972654, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -2.44
+      objectReference: {fileID: 0}
+    - target: {fileID: 2870199558531496457, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: count
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 8263815838406706618, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1.69
+      objectReference: {fileID: 0}
+    - target: {fileID: 8263815838406706618, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -2.33
+      objectReference: {fileID: 0}
+    - target: {fileID: 8263815838406706618, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 2.18
+      objectReference: {fileID: 0}
+    - target: {fileID: 8263815838406706618, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.6049112
+      objectReference: {fileID: 0}
+    - target: {fileID: 8263815838406706618, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000007450581
+      objectReference: {fileID: 0}
+    - target: {fileID: 8263815838406706618, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.796293
+      objectReference: {fileID: 0}
+    - target: {fileID: 8263815838406706618, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.000000009313226
+      objectReference: {fileID: 0}
+    - target: {fileID: 8263815838406706618, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -105.555
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 461436408775051600, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 744977480}
+  m_SourcePrefab: {fileID: 100100000, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
 --- !u!1 &1439516157
 GameObject:
   m_ObjectHideFlags: 0
@@ -1419,6 +1600,11 @@ Transform:
   m_Children: []
   m_Father: {fileID: 126844640}
   m_LocalEulerAnglesHint: {x: 30.687, y: 91.754, z: -86.73}
+--- !u!4 &1548444059 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 272659262776102053, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+  m_PrefabInstance: {fileID: 1437190595}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1614491696
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1519,6 +1705,11 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1833338634}
   m_SourcePrefab: {fileID: 100100000, guid: 0bcb2ff2e429f77459d16b0a0ae54035, type: 3}
+--- !u!82 &1784432371 stripped
+AudioSource:
+  m_CorrespondingSourceObject: {fileID: 3588299471300391963, guid: 4a5063eb0a0672b4aa884d2ce708d07e, type: 3}
+  m_PrefabInstance: {fileID: 1437190595}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1833338630 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: -5662430157902117736, guid: 0bcb2ff2e429f77459d16b0a0ae54035, type: 3}
@@ -1625,7 +1816,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8332521987539999480, guid: 8da8913f82adf724094b6d0008822f10, type: 3}
       propertyPath: m_Name
-      value: arma (2)
+      value: Matamoscas
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1634,6 +1825,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 8332521987539999480, guid: 8da8913f82adf724094b6d0008822f10, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1986405431}
+    - targetCorrespondingSourceObject: {fileID: 8332521987539999480, guid: 8da8913f82adf724094b6d0008822f10, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1986405438}
   m_SourcePrefab: {fileID: 100100000, guid: 8da8913f82adf724094b6d0008822f10, type: 3}
 --- !u!1 &1986405430 stripped
 GameObject:
@@ -1655,6 +1849,21 @@ MonoBehaviour:
   tipo: 1
   retrasoLanzable: 1.5
   retrasoArma: 3
+--- !u!114 &1986405438
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1986405430}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bef5b1fb5d6772540af545d961d3eac9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArmaMoscas
+  controladorMoscas: {fileID: 744977480}
+  moscasEnjambre1: 2
+  moscasEnjambre2: 1
 --- !u!1 &1997742293
 GameObject:
   m_ObjectHideFlags: 0
@@ -2410,8 +2619,9 @@ GameObject:
   - component: {fileID: 2024342629773730386}
   - component: {fileID: 2081251029911621048}
   - component: {fileID: 8699215045459340699}
+  - component: {fileID: 8699215045459340700}
   m_Layer: 0
-  m_Name: arma
+  m_Name: Periodico
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2836,6 +3046,7 @@ GameObject:
   - component: {fileID: 4053837150210370906}
   - component: {fileID: 4053837150210370905}
   - component: {fileID: 4053837150210370904}
+  - component: {fileID: 4053837150210370907}
   m_Layer: 0
   m_Name: Plant B
   m_TagString: Untagged
@@ -3230,6 +3441,21 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 2
+--- !u!114 &4053837150210370907
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3110001705285003927}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bef5b1fb5d6772540af545d961d3eac9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArmaMoscas
+  controladorMoscas: {fileID: 744977480}
+  moscasEnjambre1: 1
+  moscasEnjambre2: 0
 --- !u!33 &4192359196079168330
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -4508,6 +4734,21 @@ MonoBehaviour:
   tipo: 1
   retrasoLanzable: 1.5
   retrasoArma: 3
+--- !u!114 &8699215045459340700
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2035583160311136803}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bef5b1fb5d6772540af545d961d3eac9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArmaMoscas
+  controladorMoscas: {fileID: 744977480}
+  moscasEnjambre1: 1
+  moscasEnjambre2: 1
 --- !u!65 &8761137444730320331
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -4749,3 +4990,4 @@ SceneRoots:
   - {fileID: 814610974}
   - {fileID: 126844632}
   - {fileID: 23798246}
+  - {fileID: 1437190595}
