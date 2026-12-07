@@ -4967,17 +4967,17 @@ MonoBehaviour:
       TangentIn:
         x: 0
         y: 0
-        z: -0.20607294
+        z: -0.21986364
       TangentOut:
         x: 0
         y: 0
-        z: 0.20607294
+        z: 0.21986364
       Rotation:
         value:
           x: 0
-          y: 0.956505
+          y: 0.9817962
           z: 0
-          w: 0.29171586
+          w: -0.18993734
     - Position:
         x: -1.577
         y: 2.032
@@ -4985,17 +4985,17 @@ MonoBehaviour:
       TangentIn:
         x: 0
         y: 0
-        z: -0.5236672
+        z: -0.36626783
       TangentOut:
         x: 0
         y: 0
-        z: 0.5236672
+        z: 0.36626783
       Rotation:
         value:
           x: 0
-          y: 0.2408985
-          z: 0
-          w: 0.9705503
+          y: -0.019114943
+          z: -0
+          w: 0.9998173
     m_MetaData:
     - Mode: 2
       Tension: 0.5
@@ -5062,14 +5062,14 @@ MonoBehaviour:
   flyPrefabs:
   - {fileID: 919132149155446097, guid: 1c6bf4b54bcdeee44910e295f00184d7, type: 3}
   path: {fileID: 1313039024}
-  count: 8
+  count: 18
   scaleRange: {x: 0.05, y: 0.1}
   modelRotationOffset: {x: 0, y: 0, z: 0}
   zumbido: {fileID: 315418909}
   pitchRange: {x: 0.95, y: 1.05}
-  loopTimeRange: {x: 5, y: 10}
+  loopTimeRange: {x: 12.2, y: 16.2}
   reverseChance: 0.3
-  spread: 0.2
+  spread: 0.68
   noiseAmplitudeRange: {x: 0.05, y: 0.2}
   noiseFrequencyRange: {x: 0.8, y: 1.8}
 --- !u!4 &1316546863

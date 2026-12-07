@@ -13,11 +13,13 @@ public class MusicaPersistente : MonoBehaviour
     public MusicaDiaNoche Control { get; private set; }
 
     bool saliendo;
+    Coroutine rutinaSalida;
 
     void Awake()
     {
         if (Instance != null)
         {
+            // Copia de la escena: se desactiva antes de que corra su Start y se destruye.
             gameObject.SetActive(false);
             Destroy(gameObject);
             return;
@@ -40,22 +42,43 @@ public class MusicaPersistente : MonoBehaviour
 
     void AlCargarEscena(Scene escena, LoadSceneMode modo)
     {
-        if (saliendo) return;
+        if (EsPermitida(escena.name))
+        {
+            // Si volvemos a una escena válida a mitad de fundido, cancelamos la salida
+            // (antes la música se destruía igualmente y la copia de la escena ya se había autodestruido).
+            if (saliendo) CancelarSalida();
+            return;
+        }
 
-        foreach (var nombre in escenasPermitidas)
-            if (nombre == escena.name) return;   
-        StartCoroutine(FundirYDestruir());
+        if (saliendo) return;
+        rutinaSalida = StartCoroutine(FundirYDestruir());
+    }
+
+    bool EsPermitida(string nombre)
+    {
+        foreach (var n in escenasPermitidas)
+            if (n == nombre) return true;
+        return false;
+    }
+
+    void CancelarSalida()
+    {
+        if (rutinaSalida != null) StopCoroutine(rutinaSalida);
+        rutinaSalida = null;
+        saliendo = false;
+        if (Control != null) Control.SetMultiplicador(1f);
     }
 
     IEnumerator FundirYDestruir()
     {
         saliendo = true;
+        float duracion = Mathf.Max(0.01f, duracionFundidoSalida);
         float t = 0f;
 
-        while (t < duracionFundidoSalida)
+        while (t < duracion)
         {
             t += Time.unscaledDeltaTime;
-            Control.SetMultiplicador(1f - t / duracionFundidoSalida);
+            if (Control != null) Control.SetMultiplicador(1f - t / duracion);
             yield return null;
         }
 
