@@ -7,7 +7,7 @@ public class ObjetoInteractivoMesa : MonoBehaviour
 {
     public enum TipoObjeto { Lanzable, Arma }
 
-    [Header("Configuración")]
+    [Header("Configuraciï¿½n")]
     public TipoObjeto tipo = TipoObjeto.Lanzable;
     public float retrasoLanzable = 1.5f;
     public float retrasoArma = 3.0f;
@@ -40,7 +40,6 @@ public class ObjetoInteractivoMesa : MonoBehaviour
 
     void OnCollisionEnter(Collision collision)
     {
-        Debug.Log("He chocado con: " + collision.gameObject.name + " | Tag: " + collision.gameObject.tag);
         if (grab.isSelected) return;
 
         
@@ -57,7 +56,6 @@ public class ObjetoInteractivoMesa : MonoBehaviour
         
         if (collision.gameObject.GetComponent<ObjetoInteractivoMesa>() != null) return;
 
-        
         if (corrutinaRespawn == null)
         {
             float tiempo = (tipo == TipoObjeto.Lanzable) ? retrasoLanzable : retrasoArma;
@@ -69,7 +67,6 @@ public class ObjetoInteractivoMesa : MonoBehaviour
     {
         yield return new WaitForSeconds(espera);
 
-        
         if (grab.isSelected)
         {
             corrutinaRespawn = null;
