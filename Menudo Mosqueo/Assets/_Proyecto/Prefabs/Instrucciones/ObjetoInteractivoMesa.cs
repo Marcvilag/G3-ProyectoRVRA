@@ -40,7 +40,7 @@ public class ObjetoInteractivoMesa : MonoBehaviour
 
     void OnCollisionEnter(Collision collision)
     {
-        
+        Debug.Log("He chocado con: " + collision.gameObject.name + " | Tag: " + collision.gameObject.tag);
         if (grab.isSelected) return;
 
         

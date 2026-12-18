@@ -683,6 +683,10 @@ PrefabInstance:
       propertyPath: m_Mass
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 8325783956507015817, guid: 8da8913f82adf724094b6d0008822f10, type: 3}
+      propertyPath: m_CollisionDetection
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 8332521987539999480, guid: 8da8913f82adf724094b6d0008822f10, type: 3}
       propertyPath: m_Name
       value: Spray
@@ -1176,6 +1180,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1968532424180902040, guid: f4a747e5079f9d440b1870007b09bcc7, type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 13400000, guid: 9421a29962409cb41a580892cd820e32, type: 2}
     - target: {fileID: 3544613426980384815, guid: f4a747e5079f9d440b1870007b09bcc7, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0.679
@@ -1332,9 +1340,17 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -16.139
       objectReference: {fileID: 0}
+    - target: {fileID: 4626121631416212948, guid: e25ae54de6537f24fad80c458898c67a, type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 13400000, guid: 9421a29962409cb41a580892cd820e32, type: 2}
     - target: {fileID: 5945632099916540317, guid: e25ae54de6537f24fad80c458898c67a, type: 3}
       propertyPath: m_Mass
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5945632099916540317, guid: e25ae54de6537f24fad80c458898c67a, type: 3}
+      propertyPath: m_CollisionDetection
+      value: 2
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1450,6 +1466,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Raqueta
       objectReference: {fileID: 0}
+    - target: {fileID: 8489190716454869223, guid: 63aa7168e0436da4ea2638ae92cef9bf, type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 13400000, guid: 9421a29962409cb41a580892cd820e32, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2414,6 +2434,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Spray (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 7960628642282123311, guid: 8555e096aab554c45967fd84a2cdb35b, type: 3}
+      propertyPath: m_Material
+      value: 
+      objectReference: {fileID: 13400000, guid: 9421a29962409cb41a580892cd820e32, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
