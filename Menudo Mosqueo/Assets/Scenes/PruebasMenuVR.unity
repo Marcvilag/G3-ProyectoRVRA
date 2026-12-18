@@ -394,7 +394,7 @@ MonoBehaviour:
   colorEmision: {r: 0.8915094, g: 0.7673654, b: 0.12615697, a: 1}
   duracionFundido: 0.5
   intensidadEncendida: 2
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 752617672}
   clipEncender: {fileID: 8300000, guid: 8652bb5ff0582ae429cef8b70978b182, type: 3}
   clipApagar: {fileID: 8300000, guid: 8652bb5ff0582ae429cef8b70978b182, type: 3}
   variacionPitch: 0.04
@@ -1264,7 +1264,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: -1415109684940476420, guid: b8b49c31c45d27547821f091f83611bc, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: 9543aaa149826fa4e9f1b872f868ddf0, type: 3}
+  m_Resource: {fileID: 8300000, guid: dc0ab96714b60664b80a4672293a6487, type: 3}
   m_PlayOnAwake: 1
   m_Volume: 1
   m_Pitch: 1
@@ -2702,6 +2702,7 @@ GameObject:
   - component: {fileID: 752617669}
   - component: {fileID: 752617671}
   - component: {fileID: 752617670}
+  - component: {fileID: 752617672}
   m_Layer: 0
   m_Name: Point Light
   m_TagString: Untagged
@@ -2818,6 +2819,103 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!82 &752617672
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 752617668}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: -7279900207338129126, guid: b8b49c31c45d27547821f091f83611bc, type: 2}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 9a8b02bf84cc9474aad207bfe12cf20f, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!4 &770652466 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 426936336669383758, guid: afc463c49fd06aa4c868983b15a150f9, type: 3}
@@ -4297,9 +4395,9 @@ MonoBehaviour:
   pressHaptic: {x: 0.4, y: 0.1}
   releaseHaptic: {x: 0.2, y: 0.06}
   audioSource: {fileID: 0}
-  hoverClip: {fileID: 8300000, guid: 98effc42833360e498ce125f5b09c7d6, type: 3}
-  pressClip: {fileID: 8300000, guid: e6724fbc8d5f9e147b9a5adf826319e2, type: 3}
-  releaseClip: {fileID: 8300000, guid: 06013bcc08846b0429fb22d6718d3d7e, type: 3}
+  hoverClip: {fileID: 8300000, guid: 6b0ebd9fd216b6142b361979eca13e7a, type: 3}
+  pressClip: {fileID: 8300000, guid: ee9e7daa2fc65c34ca71ee84d4e5fc51, type: 3}
+  releaseClip: {fileID: 8300000, guid: b2af3a44ccbc47c4982a33f82fa4cd49, type: 3}
   pitchVariation: 0.05
 --- !u!65 &1168794065
 BoxCollider:
@@ -5859,6 +5957,7 @@ GameObject:
   - component: {fileID: 1519145590}
   - component: {fileID: 1519145592}
   - component: {fileID: 1519145591}
+  - component: {fileID: 1519145593}
   m_Layer: 0
   m_Name: Point Light
   m_TagString: Untagged
@@ -5975,6 +6074,103 @@ Light:
   m_LightUnit: 1
   m_LuxAtDistance: 1
   m_EnableSpotReflector: 1
+--- !u!82 &1519145593
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1519145589}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: -7279900207338129126, guid: b8b49c31c45d27547821f091f83611bc, type: 2}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: 9a8b02bf84cc9474aad207bfe12cf20f, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1001 &1524294166
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -6080,7 +6276,7 @@ AudioSource:
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: -1415109684940476420, guid: b8b49c31c45d27547821f091f83611bc, type: 2}
   m_audioClip: {fileID: 0}
-  m_Resource: {fileID: 8300000, guid: d11dbf03b2bc6254085758c0cab0d7f6, type: 3}
+  m_Resource: {fileID: 8300000, guid: 78d6ca26e9dfd634f821dc37e4df9b5a, type: 3}
   m_PlayOnAwake: 0
   m_Volume: 1
   m_Pitch: 1
@@ -6193,7 +6389,7 @@ MonoBehaviour:
   colorEmision: {r: 0.9481132, g: 0.8222538, b: 0.022361157, a: 1}
   duracionFundido: 0.5
   intensidadEncendida: 2
-  audioSource: {fileID: 0}
+  audioSource: {fileID: 1519145593}
   clipEncender: {fileID: 8300000, guid: 8652bb5ff0582ae429cef8b70978b182, type: 3}
   clipApagar: {fileID: 8300000, guid: 8652bb5ff0582ae429cef8b70978b182, type: 3}
   variacionPitch: 0.04
@@ -6462,9 +6658,9 @@ MonoBehaviour:
   pressHaptic: {x: 0.4, y: 0.1}
   releaseHaptic: {x: 0.2, y: 0.06}
   audioSource: {fileID: 0}
-  hoverClip: {fileID: 8300000, guid: 98effc42833360e498ce125f5b09c7d6, type: 3}
-  pressClip: {fileID: 8300000, guid: e6724fbc8d5f9e147b9a5adf826319e2, type: 3}
-  releaseClip: {fileID: 8300000, guid: 06013bcc08846b0429fb22d6718d3d7e, type: 3}
+  hoverClip: {fileID: 8300000, guid: 6b0ebd9fd216b6142b361979eca13e7a, type: 3}
+  pressClip: {fileID: 8300000, guid: ee9e7daa2fc65c34ca71ee84d4e5fc51, type: 3}
+  releaseClip: {fileID: 8300000, guid: b2af3a44ccbc47c4982a33f82fa4cd49, type: 3}
   pitchVariation: 0.05
 --- !u!65 &1699793776
 BoxCollider:
@@ -7061,9 +7257,9 @@ MonoBehaviour:
   pressHaptic: {x: 0.4, y: 0.1}
   releaseHaptic: {x: 0.2, y: 0.06}
   audioSource: {fileID: 0}
-  hoverClip: {fileID: 8300000, guid: 98effc42833360e498ce125f5b09c7d6, type: 3}
-  pressClip: {fileID: 8300000, guid: e6724fbc8d5f9e147b9a5adf826319e2, type: 3}
-  releaseClip: {fileID: 8300000, guid: 06013bcc08846b0429fb22d6718d3d7e, type: 3}
+  hoverClip: {fileID: 8300000, guid: 6b0ebd9fd216b6142b361979eca13e7a, type: 3}
+  pressClip: {fileID: 8300000, guid: ee9e7daa2fc65c34ca71ee84d4e5fc51, type: 3}
+  releaseClip: {fileID: 8300000, guid: b2af3a44ccbc47c4982a33f82fa4cd49, type: 3}
   pitchVariation: 0.05
 --- !u!65 &1812303308
 BoxCollider:
@@ -7255,9 +7451,9 @@ MonoBehaviour:
   pressHaptic: {x: 0.4, y: 0.1}
   releaseHaptic: {x: 0.2, y: 0.06}
   audioSource: {fileID: 0}
-  hoverClip: {fileID: 8300000, guid: 98effc42833360e498ce125f5b09c7d6, type: 3}
-  pressClip: {fileID: 8300000, guid: e6724fbc8d5f9e147b9a5adf826319e2, type: 3}
-  releaseClip: {fileID: 8300000, guid: 06013bcc08846b0429fb22d6718d3d7e, type: 3}
+  hoverClip: {fileID: 8300000, guid: 6b0ebd9fd216b6142b361979eca13e7a, type: 3}
+  pressClip: {fileID: 8300000, guid: ee9e7daa2fc65c34ca71ee84d4e5fc51, type: 3}
+  releaseClip: {fileID: 8300000, guid: b2af3a44ccbc47c4982a33f82fa4cd49, type: 3}
   pitchVariation: 0.05
 --- !u!65 &1853741584
 BoxCollider:

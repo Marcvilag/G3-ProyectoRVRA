@@ -126,6 +126,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 26298160128b464469839b519a9fc10e, type: 3}
       insertIndex: -1
       addedObject: {fileID: 6969247145359905725}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 26298160128b464469839b519a9fc10e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1967382580356443265}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 26298160128b464469839b519a9fc10e, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 9042293163773527814}
   m_SourcePrefab: {fileID: 100100000, guid: 26298160128b464469839b519a9fc10e, type: 3}
 --- !u!4 &7189364091353131669 stripped
 Transform:
@@ -420,3 +426,133 @@ MonoBehaviour:
   m_LimitAngularVelocity: 0
   m_MaxLinearVelocityDelta: 10
   m_MaxAngularVelocityDelta: 20
+--- !u!82 &1967382580356443265
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7533976957348556847}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: -7279900207338129126, guid: b8b49c31c45d27547821f091f83611bc, type: 2}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 0
+  MinDistance: 0.5
+  MaxDistance: 15
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!114 &9042293163773527814
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7533976957348556847}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4521cae6a609075459e7fd8c16ea311c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SonidoObjeto
+  clipsAgarrar:
+  - {fileID: 8300000, guid: 756c360f9eaee014e99ed1616bb81695, type: 3}
+  clipsAgarrarAlterno:
+  - {fileID: 8300000, guid: 6b0ebd9fd216b6142b361979eca13e7a, type: 3}
+  clipsSoltar:
+  - {fileID: 8300000, guid: ec8dd608b710050479e8abc585b2bba4, type: 3}
+  modoUso: 2
+  clipsUsar:
+  - {fileID: 8300000, guid: f40ba00d19f55354684fc047633ee7d3, type: 3}
+  clipBucle: {fileID: 8300000, guid: c25645fa3bac8c544ad162670870d09a, type: 3}
+  fundidoBucle: 0.08
+  clipsImpacto:
+  - {fileID: 8300000, guid: a83ce348d7a823446a41b760dc71e411, type: 3}
+  velocidadMinima: 0.6
+  velocidadMaxima: 6
+  rangoVolumenImpacto: {x: 0.2, y: 1}
+  cooldownImpacto: 0.08
+  tiempoGraciaTrasAgarrar: 0.15
+  clipsAcierto: []
+  variacionPitch: 0.08
+  volumenGeneral: 1
