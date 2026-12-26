@@ -18,6 +18,7 @@ public class GeneradorPasillos : MonoBehaviour
     public int tramosActivos = 5;           // cuántos tramos hay a la vez
     public int tramosDetras = 1;            // cuántos se dejan detrás del jugador
     public float largoTramo = 10f;
+    public int tramosSinArma = 1;           // los primeros tramos, sin arma
 
     [Header("Tapas (opcionales)")]
     public Transform fondoDelante;          // tapa oscura al final del pasillo
@@ -30,6 +31,7 @@ public class GeneradorPasillos : MonoBehaviour
     Vector3 siguientePos;
     Quaternion siguienteRot;
     int ultimoTipo = -1;
+    int colocados;
 
     void Start()
     {
@@ -102,6 +104,9 @@ public class GeneradorPasillos : MonoBehaviour
         tramo.obj.SetActive(true);
         activos.Add(tramo);
         ultimoTipo = tramo.tipo;
+        var armas = tramo.obj.GetComponent<PasilloArmas>();
+        if (armas) armas.Preparar(colocados >= tramosSinArma);
+        colocados++;
 
         if (tramo.salida) { siguientePos = tramo.salida.position; siguienteRot = tramo.salida.rotation; }
         else siguientePos += siguienteRot * Vector3.forward * largoTramo;

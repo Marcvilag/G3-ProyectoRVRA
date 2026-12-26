@@ -159,6 +159,7 @@ MonoBehaviour:
   tramosActivos: 6
   tramosDetras: 2
   largoTramo: 10
+  tramosSinArma: 1
   fondoDelante: {fileID: 548994135}
   fondoDetras: {fileID: 528756848}
 --- !u!4 &114292554
