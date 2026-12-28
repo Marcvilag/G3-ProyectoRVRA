@@ -11,6 +11,7 @@ public class MenuController : MonoBehaviour
     [SerializeField] private string escenaJuego = "Juego";
     [SerializeField] private string escenaVideo360 = "Video360";
     [SerializeField] private string PruebasMenuVR = "PruebasMenuVR";
+    [SerializeField] private string escenaInstrucciones = "Instrucciones";
 
     [Header("Paneles (opcional)")]
     [Tooltip("Panel con los botones principales")]
@@ -21,6 +22,8 @@ public class MenuController : MonoBehaviour
     public void Jugar() => SceneManager.LoadScene(escenaJuego);
 
     public void AbrirVideo360() => SceneManager.LoadScene(escenaVideo360);
+
+    public void AbrirInstrucciones() => SceneManager.LoadScene(escenaInstrucciones);
 
     public void AbrirPruebaEscenario() => SceneManager.LoadScene("PruebaEscenario");
     public void AbrirPruebasMenuVR() => SceneManager.LoadScene(PruebasMenuVR);    
