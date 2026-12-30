@@ -12,7 +12,7 @@ GameObject:
   - component: {fileID: 5834907797156714095}
   - component: {fileID: 9185818256701881407}
   - component: {fileID: 3200264746461837720}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Techo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -121,7 +121,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 6587967752506765921}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Hueco_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -156,7 +156,7 @@ GameObject:
   - component: {fileID: 8570582714509894465}
   - component: {fileID: 9152585065859128702}
   - component: {fileID: 830973326010905293}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Suelo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -267,7 +267,7 @@ GameObject:
   - component: {fileID: 4185999345607906891}
   - component: {fileID: 8830567043323297986}
   - component: {fileID: 135009353450106996}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -355,7 +355,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 3953546900491667624}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Pasillo_Recto
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -392,7 +392,7 @@ GameObject:
   - component: {fileID: 6779198659133478025}
   - component: {fileID: 2293702514288908202}
   - component: {fileID: 4222305448879964009}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -480,7 +480,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2068784114463630115}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Hueco_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -513,7 +513,7 @@ GameObject:
   m_Component:
   - component: {fileID: 875290170615580059}
   - component: {fileID: 3135864877315093521}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Pasillo
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -567,7 +567,7 @@ GameObject:
   - component: {fileID: 8842490675364189350}
   - component: {fileID: 7233385825623332302}
   - component: {fileID: 6869762224169308016}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -655,7 +655,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 422053764523344741}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Hueco_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -689,7 +689,7 @@ GameObject:
   - component: {fileID: 6619975311288961627}
   - component: {fileID: 9075025137078305831}
   - component: {fileID: 8915688648545353832}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Cube
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -779,7 +779,7 @@ GameObject:
   - component: {fileID: 3036213128107541419}
   - component: {fileID: 1536111761686160491}
   - component: {fileID: 1034373482664491080}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Spot Light
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -904,7 +904,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2638668406415855811}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Armas
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -942,7 +942,7 @@ GameObject:
   - component: {fileID: 5294408408721495639}
   - component: {fileID: 1467800303601150522}
   - component: {fileID: 8359968267300024097}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Pared_Izq
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1051,7 +1051,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1263611395581298679}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Hueco_4
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1086,7 +1086,7 @@ GameObject:
   - component: {fileID: 4126388784093685270}
   - component: {fileID: 9192378917801778888}
   - component: {fileID: 197345841968113000}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Pared_Der
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1195,7 +1195,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1783353917536110949}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Decoracion
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -1293,6 +1293,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Window C
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 68591d96030f1fb42b1aefe3aa61ba13, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1366,6 +1370,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 0be5951a874297941af0e8db34b03999, type: 3}
       propertyPath: m_Name
       value: Plant A
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0be5951a874297941af0e8db34b03999, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1441,6 +1449,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Ceiling Fan
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: feeb622a0d16c2148854541b7548eaf2, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1514,6 +1526,14 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: d92c0827ea5c8254da6673a6e97bf372, type: 3}
       propertyPath: m_Name
       value: rugRounded
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: d92c0827ea5c8254da6673a6e97bf372, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 1385279519523387697, guid: d92c0827ea5c8254da6673a6e97bf372, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1593,6 +1613,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Wall Light
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: a06e134943c656444a65b2dff1c93ffb, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -1670,6 +1694,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sofa A
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 062e3a488529a4942be2d03dde7fc635, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1740,9 +1768,21 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8296768282899186452, guid: 3dbdd1b621f763947b30ca83d3faf0fa, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: -643369849244796005, guid: 3dbdd1b621f763947b30ca83d3faf0fa, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 3dbdd1b621f763947b30ca83d3faf0fa, type: 3}
       propertyPath: m_Name
       value: Door B
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3dbdd1b621f763947b30ca83d3faf0fa, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1762,6 +1802,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1783353917536110949}
     m_Modifications:
+    - target: {fileID: -9196736012490979640, guid: 269f64186b0994f40b3879ec42b36059, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 269f64186b0994f40b3879ec42b36059, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.25
@@ -1814,9 +1858,41 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -8426372335554069480, guid: 269f64186b0994f40b3879ec42b36059, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: -5787257137216538244, guid: 269f64186b0994f40b3879ec42b36059, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: -4501204383858885952, guid: 269f64186b0994f40b3879ec42b36059, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: -4228374496944795362, guid: 269f64186b0994f40b3879ec42b36059, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: -2536415936719820955, guid: 269f64186b0994f40b3879ec42b36059, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 919132149155446097, guid: 269f64186b0994f40b3879ec42b36059, type: 3}
       propertyPath: m_Name
       value: Drawer A
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 269f64186b0994f40b3879ec42b36059, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4582202840079957012, guid: 269f64186b0994f40b3879ec42b36059, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 6868065137479944822, guid: 269f64186b0994f40b3879ec42b36059, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1892,6 +1968,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Glass
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 0c85a690e3cd80d4398195b15bb1fe20, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1965,6 +2045,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 3bbb14cae6fef064d8687aec6b1851cd, type: 3}
       propertyPath: m_Name
       value: Vase
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 3bbb14cae6fef064d8687aec6b1851cd, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2040,6 +2124,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Chair D
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 666dd7b7aeb6f764fa69632007f03752, type: 3}
+      propertyPath: m_Layer
+      value: 3
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2113,6 +2201,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: ce5bec7149c17e24ca7f728bb45e5468, type: 3}
       propertyPath: m_Name
       value: Books B
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: ce5bec7149c17e24ca7f728bb45e5468, type: 3}
+      propertyPath: m_Layer
+      value: 3
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

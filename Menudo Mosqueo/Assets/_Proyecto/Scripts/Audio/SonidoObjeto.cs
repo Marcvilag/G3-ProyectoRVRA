@@ -1,6 +1,8 @@
+using System;
 using UnityEngine;
 using UnityEngine.XR.Interaction.Toolkit;               // Eventos (SelectEnterEventArgs...) en XRI 3.x
 using UnityEngine.XR.Interaction.Toolkit.Interactables; // XRBaseInteractable en XRI 3.x
+using Random = UnityEngine.Random;
 
 public enum ModoUso { Ninguno, UnaVez, Bucle }
 
@@ -9,6 +11,7 @@ public enum ModoUso { Ninguno, UnaVez, Bucle }
 /// agarrar / soltar / usar (gatillo) / impactos / acierto en objetivo.
 /// Ponlo en la RAÍZ del prefab (junto al Rigidbody y al XRGrabInteractable o XRSimpleInteractable),
 /// porque OnCollisionEnter se recibe en el objeto que tiene el Rigidbody.
+/// Además lanza eventos para que otros scripts (EfectosObjeto) vayan sincronizados con el audio.
 /// </summary>
 [DisallowMultipleComponent]
 [RequireComponent(typeof(AudioSource))]
@@ -27,6 +30,8 @@ public class SonidoObjeto : MonoBehaviour
     [Tooltip("Modo Bucle: suena mientras el gatillo está pulsado (ventilador, taladro...).")]
     [SerializeField] AudioClip clipBucle;
     [SerializeField] float fundidoBucle = 0.08f;
+    [Tooltip("El 'Clip Bucle' suena mientras el objeto está agarrado (raqueta eléctrica).")]
+    [SerializeField] bool bucleAlAgarrar;
 
     [Header("Impactos (colisiones)")]
     [SerializeField] AudioClip[] clipsImpacto;
@@ -44,6 +49,15 @@ public class SonidoObjeto : MonoBehaviour
     [Header("General")]
     [SerializeField, Range(0f, 0.3f)] float variacionPitch = 0.08f;
     [SerializeField, Range(0f, 1f)] float volumenGeneral = 1f;
+
+    // ---------- Eventos para efectos visuales ----------
+    public event Action<Vector3> Agarrado;               // posición de la mano
+    public event Action Soltado;
+    public event Action UsoIniciado;
+    public event Action UsoTerminado;
+    public event Action<Vector3, Vector3, float> Impacto; // punto, normal, intensidad 0-1
+
+    public bool Destruyendose => destruyendose;
 
     AudioSource fuente;
     AudioSource fuenteBucle;
@@ -91,7 +105,7 @@ public class SonidoObjeto : MonoBehaviour
             Debug.LogWarning($"[SonidoObjeto] '{name}': no hay XRGrabInteractable/XRSimpleInteractable. Solo funcionarán los impactos.", this);
 #endif
 
-        if (modoUso == ModoUso.Bucle && clipBucle != null)
+        if ((modoUso == ModoUso.Bucle || bucleAlAgarrar) && clipBucle != null)
         {
             fuenteBucle = gameObject.AddComponent<AudioSource>();
             fuenteBucle.clip = clipBucle;
@@ -132,7 +146,8 @@ public class SonidoObjeto : MonoBehaviour
 
     // ---------- Eventos XR ----------
 
-    void AlSeleccionar(SelectEnterEventArgs _) => ReproducirAgarrar();
+    void AlSeleccionar(SelectEnterEventArgs args) =>
+        Agarrar(args.interactorObject.GetAttachTransform(args.interactableObject).position);
 
     void AlDeseleccionar(SelectExitEventArgs _)
     {
@@ -142,11 +157,18 @@ public class SonidoObjeto : MonoBehaviour
     }
 
     void AlActivar(ActivateEventArgs _) => ReproducirUsar();
-    void AlDesactivar(DeactivateEventArgs _) => DetenerBucle();
+
+    void AlDesactivar(DeactivateEventArgs _)
+    {
+        if (!bucleAlAgarrar) bucleActivo = false; // el zumbido de "agarrado" no se corta con el gatillo
+        UsoTerminado?.Invoke();
+    }
 
     // ---------- API pública (también útil para UnityEvents u otros scripts) ----------
 
-    public void ReproducirAgarrar()
+    public void ReproducirAgarrar() => Agarrar(transform.position);
+
+    void Agarrar(Vector3 posicion)
     {
         noImpactarHasta = Time.time + tiempoGraciaTrasAgarrar;
 
@@ -159,17 +181,28 @@ public class SonidoObjeto : MonoBehaviour
         {
             Reproducir(clipsAgarrar, 1f);
         }
+
+        if (bucleAlAgarrar) IniciarBucle();
+        Agarrado?.Invoke(posicion);
     }
 
-    public void ReproducirSoltar() => Reproducir(clipsSoltar, 1f);
+    public void ReproducirSoltar()
+    {
+        Reproducir(clipsSoltar, 1f);
+        Soltado?.Invoke();
+    }
 
     public void ReproducirUsar()
     {
         if (modoUso == ModoUso.UnaVez) Reproducir(clipsUsar, 1f);
         else if (modoUso == ModoUso.Bucle) IniciarBucle();
+        UsoIniciado?.Invoke();
     }
 
     public void ReproducirAcierto() => Reproducir(clipsAcierto, 1f);
+
+    /// <summary>Para sonidos puntuales pedidos por otros scripts (chispazos).</summary>
+    public void ReproducirExtra(AudioClip[] clips, float volumen) => Reproducir(clips, volumen);
 
     /// <summary>Reproduce el sonido de acierto y destruye el objeto cuando termina.</summary>
     public void DestruirTrasAcierto()
@@ -190,7 +223,11 @@ public class SonidoObjeto : MonoBehaviour
         }
     }
 
-    public void DetenerBucle() => bucleActivo = false;
+    public void DetenerBucle()
+    {
+        bucleActivo = false;
+        UsoTerminado?.Invoke();
+    }
 
     // ---------- Bucle con fundido (evita clics al empezar/parar) ----------
 
@@ -216,15 +253,22 @@ public class SonidoObjeto : MonoBehaviour
 
     void OnCollisionEnter(Collision c)
     {
+        if (c.contactCount == 0) return;
+        var contacto = c.GetContact(0);
+        ImpactoManual(contacto.point, contacto.normal, c.relativeVelocity.magnitude);
+    }
+
+    /// <summary>Público para poder llamarlo también desde un trigger (p. ej. al golpear una mosca).</summary>
+    public void ImpactoManual(Vector3 punto, Vector3 normal, float v)
+    {
         if (destruyendose) return;
-        if (clipsImpacto == null || clipsImpacto.Length == 0) return;
+        bool hayClips = clipsImpacto != null && clipsImpacto.Length > 0;
+        if (!hayClips && Impacto == null) return;
 
         float ahora = Time.time;
         if (ahora - tiempoInicio < 0.5f) return;        // ignora el "asentamiento" al cargar la escena
         if (ahora < noImpactarHasta) return;            // ignora el contacto con la mano al agarrar
         if (ahora - ultimoImpacto < cooldownImpacto) return;
-
-        float v = c.relativeVelocity.magnitude;
         if (v < velocidadMinima) return;
 
         if (ahora < inicioVentana || ahora - inicioVentana > DuracionVentana)
@@ -238,6 +282,7 @@ public class SonidoObjeto : MonoBehaviour
 
         float t = Mathf.InverseLerp(velocidadMinima, velocidadMaxima, v);
         Reproducir(clipsImpacto, Mathf.Lerp(rangoVolumenImpacto.x, rangoVolumenImpacto.y, t));
+        Impacto?.Invoke(punto, normal, t);
     }
 
     // ---------- Núcleo ----------
@@ -271,7 +316,9 @@ public class SonidoObjeto : MonoBehaviour
 
         foreach (var i in go.GetComponentsInChildren<XRBaseInteractable>()) i.enabled = false; // suelta el objeto de la mano
         foreach (var c in go.GetComponentsInChildren<Collider>()) c.enabled = false;
-        foreach (var r in go.GetComponentsInChildren<Renderer>()) r.enabled = false;
+        foreach (var p in go.GetComponentsInChildren<ParticleSystem>()) p.Stop(false, ParticleSystemStopBehavior.StopEmitting);
+        foreach (var r in go.GetComponentsInChildren<Renderer>())
+            if (!(r is ParticleSystemRenderer)) r.enabled = false; // las partículas vivas terminan solas
 
         var rb = go.GetComponent<Rigidbody>();
         if (rb != null && !rb.isKinematic)
@@ -287,8 +334,9 @@ public class SonidoObjeto : MonoBehaviour
     // ---------- Pruebas desde el Inspector (en Play Mode: clic derecho en el componente) ----------
 
     [ContextMenu("Probar: agarrar")] void TestAgarrar() => ReproducirAgarrar();
-    [ContextMenu("Probar: soltar")] void TestSoltar() => ReproducirSoltar();
+    [ContextMenu("Probar: soltar")] void TestSoltar() { DetenerBucle(); ReproducirSoltar(); }
     [ContextMenu("Probar: usar (pulsar)")] void TestUsar() => ReproducirUsar();
     [ContextMenu("Probar: usar (soltar gatillo)")] void TestUsarFin() => DetenerBucle();
+    [ContextMenu("Probar: impacto")] void TestImpacto() => ImpactoManual(transform.position, Vector3.up, velocidadMaxima);
     [ContextMenu("Probar: acierto")] void TestAcierto() => ReproducirAcierto();
 }

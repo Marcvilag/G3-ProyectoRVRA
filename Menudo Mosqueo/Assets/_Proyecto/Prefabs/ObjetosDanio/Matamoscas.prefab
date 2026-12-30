@@ -101,6 +101,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 7e0ff0cb24203d4489dbec9a6e19e731, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1818837052944633255}
+    - targetCorrespondingSourceObject: {fileID: -8679921383154817045, guid: 7e0ff0cb24203d4489dbec9a6e19e731, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6430950583974697069}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7e0ff0cb24203d4489dbec9a6e19e731, type: 3}
       insertIndex: -1
@@ -120,6 +123,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7e0ff0cb24203d4489dbec9a6e19e731, type: 3}
       insertIndex: -1
       addedObject: {fileID: -8385342345860575638}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 7e0ff0cb24203d4489dbec9a6e19e731, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 756582913728705232}
   m_SourcePrefab: {fileID: 100100000, guid: 7e0ff0cb24203d4489dbec9a6e19e731, type: 3}
 --- !u!1 &2471956870010436275 stripped
 GameObject:
@@ -242,10 +248,34 @@ MonoBehaviour:
       m_Calls: []
   m_SelectEntered:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 8867599723796750489}
+        m_TargetAssemblyTypeName: UnityEngine.ParticleSystem, UnityEngine
+        m_MethodName: Stop
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_SelectExited:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 8867599723796750489}
+        m_TargetAssemblyTypeName: UnityEngine.ParticleSystem, UnityEngine
+        m_MethodName: Play
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
   m_FirstFocusEntered:
     m_PersistentCalls:
       m_Calls: []
@@ -444,7 +474,9 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 88490a2491cd5354c86473a311880989, type: 3}
   clipBucle: {fileID: 0}
   fundidoBucle: 0.08
-  clipsImpacto: []
+  bucleAlAgarrar: 0
+  clipsImpacto:
+  - {fileID: 8300000, guid: cc54f447406b46e4ebc2b8ba34a3e250, type: 3}
   velocidadMinima: 0.6
   velocidadMaxima: 6
   rangoVolumenImpacto: {x: 0.2, y: 1}
@@ -453,8 +485,106 @@ MonoBehaviour:
   clipsAcierto: []
   variacionPitch: 0.08
   volumenGeneral: 1
+--- !u!114 &756582913728705232
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2471956870010436275}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15402199fdf95794e9546ff1f2731224, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EfectosGolpe
+  prefabAgarrar: {fileID: 0}
+  prefabImpacto: {fileID: 4930326225114204779, guid: 242e5f833239b0040a50a78d6aced402, type: 3}
+  impactoSoloAgarrado: 1
 --- !u!4 &2956040317255458825 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 7e0ff0cb24203d4489dbec9a6e19e731, type: 3}
   m_PrefabInstance: {fileID: 3354986545202579426}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1001 &7110718593364630972
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 2956040317255458825}
+    m_Modifications:
+    - target: {fileID: 1855010349691075877, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+      propertyPath: playOnAwake
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1855010349691075877, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+      propertyPath: scalingMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3646534618823911094, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+      propertyPath: m_Name
+      value: Particle System Anillo
+      objectReference: {fileID: 0}
+    - target: {fileID: 4292224672334120401, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.00008703768
+      objectReference: {fileID: 0}
+    - target: {fileID: 4292224672334120401, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.021656366
+      objectReference: {fileID: 0}
+    - target: {fileID: 4292224672334120401, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.006337953
+      objectReference: {fileID: 0}
+    - target: {fileID: 4292224672334120401, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4292224672334120401, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4292224672334120401, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4292224672334120401, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4292224672334120401, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4292224672334120401, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4292224672334120401, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7979414328898645336, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+      propertyPath: playOnAwake
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7979414328898645336, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+      propertyPath: scalingMode
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+--- !u!4 &6430950583974697069 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4292224672334120401, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+  m_PrefabInstance: {fileID: 7110718593364630972}
+  m_PrefabAsset: {fileID: 0}
+--- !u!198 &8867599723796750489 stripped
+ParticleSystem:
+  m_CorrespondingSourceObject: {fileID: 1855010349691075877, guid: 97960cbd219d91348832963a7856be8e, type: 3}
+  m_PrefabInstance: {fileID: 7110718593364630972}
   m_PrefabAsset: {fileID: 0}
